@@ -527,3 +527,12 @@ body {
 	border: 0;
 	margin-top: 5rem;
 }
+
+#redes-sociales {
+	margin-top: 4rem;
+}
+
+#redes-subtitulo {
+	border-bottom: 3px solid var(--azul-general);
+	margin-bottom: 1rem;
+}
