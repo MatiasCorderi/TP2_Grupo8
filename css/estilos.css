@@ -507,6 +507,6 @@ body {
     width: 360px;          
     aspect-ratio: 16 / 9;   
     margin: 0 0 1rem 1.5rem;
-    border: 0;
+	border: 0;
 	margin-top: 5rem;
 }
