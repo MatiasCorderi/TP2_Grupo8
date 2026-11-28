@@ -1,5 +1,4 @@
 /* Paleta de colores */
-
 :root {
   --azul-general: #0477BF;
   --azul-profundo: #305096;
@@ -91,6 +90,7 @@ body {
 	margin-bottom: 1rem;
 	font-weight: 700;
     font-family: "Barlow", sans-serif;
+	text-shadow: 2px 2px 10px rgb(0, 0, 0);
 }
 
 .subtitulo-principal {
@@ -98,6 +98,7 @@ body {
     color: var(--blanco);
     margin-bottom: 1.5rem;
     font-family: "Barlow", sans-serif;
+	text-shadow: 2px 2px 10px rgb(0, 0, 0);
 }
 
 #presentacion {
@@ -201,15 +202,31 @@ body {
 .tarjeta-titulo {
 	font-size: 1.25rem;
 	margin-bottom: 0.8rem;
-	color: var(--celeste);
+	color: var(--azul-oscuro);
 	font-weight: bold;
     font-family: "Barlow", sans-serif;
+}
+
+.tarjeta-titulo-galeria {
+	font-size: 1.25rem;
+	margin-bottom: 0.3rem;
+	color: var(--blanco);
+	font-weight: bold;
+    font-family: "Barlow", sans-serif;
+	text-shadow: 3px 3px 2px var(--negro-gris);
 }
 
 .tarjeta-texto {
 	color: #000000;
 	margin-bottom: 1.2rem;
     font-family: "Barlow", sans-serif;
+}
+
+.tarjeta-texto-galeria {
+	color: var(--blanco);
+	margin-bottom: 1rem;
+    font-family: "Barlow", sans-serif;
+	text-shadow: 3px 3px 2px var(--negro-gris);
 }
 
 /* TARJETAS DE GALERÍA (CON CAPA OSCURA DE FONDO) */

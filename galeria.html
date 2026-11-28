@@ -4,15 +4,13 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Galería de Obras - Helmut Ditsch</title>
-    
-    <!-- 1. Framework CSS (Tailwind CSS via CDN) -->
     <script src="https://cdn.tailwindcss.com"></script>
-    
-    <!-- 2. Librería JS Externa (SweetAlert2) -->
     <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
-
-    <!-- 3. Estilos Personalizados -->
     <link rel="stylesheet" href="css/estilos.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,
+    800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
 </head>
 <body>
 
@@ -56,8 +54,8 @@
             <!-- 1. La Cordillera (1999) -->
             <div class="tarjeta-obra montana monumental" style="background-image: url('img/cordillera.jpg');">
                 <div class="tarjeta-capa-oscura">
-                    <h3 class="tarjeta-titulo">La Cordillera (1999)</h3>
-                    <p class="tarjeta-texto">Banco Central de Austria (OeNB).</p>
+                    <h3 class="tarjeta-titulo-galeria">La Cordillera (1999)</h3>
+                    <p class="tarjeta-texto-galeria">Banco Central de Austria (OeNB).</p>
                     <button class="btn-detalle bg-blue-600 text-white px-3 py-1 rounded text-sm hover:bg-blue-700" 
                             data-titulo="La Cordillera (1999)" 
                             data-imagen="img/cordillera.jpg"
@@ -70,8 +68,8 @@
             <!-- 2. El Mar II (2005) -->
             <div class="tarjeta-obra mar monumental" style="background-image: url('img/mar_2.jpg');">
                 <div class="tarjeta-capa-oscura">
-                    <h3 class="tarjeta-titulo">El Mar II (2005)</h3>
-                    <p class="tarjeta-texto">Récord de USD 865.000 en 2010.</p>
+                    <h3 class="tarjeta-titulo-galeria">El Mar II (2005)</h3>
+                    <p class="tarjeta-texto-galeria">Récord de USD 865.000 en 2010.</p>
                     <button class="btn-detalle bg-blue-600 text-white px-3 py-1 rounded text-sm hover:bg-blue-700" 
                             data-titulo="El Mar II (2005)" 
                             data-imagen="img/mar_2.jpg"
@@ -84,8 +82,8 @@
             <!-- 3. Cosmigonon (2016) -->
             <div class="tarjeta-obra montana monumental" style="background-image: url('img/cosmigonon.jpg');">
                 <div class="tarjeta-capa-oscura">
-                    <h3 class="tarjeta-titulo">Cosmigonon (2016)</h3>
-                    <p class="tarjeta-texto">Récord histórico de USD 1.500.000.</p>
+                    <h3 class="tarjeta-titulo-galeria">Cosmigonon (2016)</h3>
+                    <p class="tarjeta-texto-galeria">Récord histórico de USD 1.500.000.</p>
                     <button class="btn-detalle bg-blue-600 text-white px-3 py-1 rounded text-sm hover:bg-blue-700" 
                             data-titulo="Cosmigonon (2016)" 
                             data-imagen="img/cosmigonon.jpg"
@@ -98,8 +96,8 @@
             <!-- 4. Perito Moreno (2017) -->
             <div class="tarjeta-obra montana monumental" style="background-image: url('img/perito_moreno.webp');">
                 <div class="tarjeta-capa-oscura">
-                    <h3 class="tarjeta-titulo">Perito Moreno (2017)</h3>
-                    <p class="tarjeta-texto">Lienzo gigante de 12 x 2 metros.</p>
+                    <h3 class="tarjeta-titulo-galeria">Perito Moreno (2017)</h3>
+                    <p class="tarjeta-texto-galeria">Lienzo gigante de 12 x 2 metros.</p>
                     <button class="btn-detalle bg-blue-600 text-white px-3 py-1 rounded text-sm hover:bg-blue-700" 
                             data-titulo="Glaciar Perito Moreno (2017)" 
                             data-imagen="img/perito_moreno.webp"
@@ -112,8 +110,8 @@
             <!-- 5. Point Of No Return II -->
             <div class="tarjeta-obra monumental" style="background-image: url('img/retorno_2.jpg');">
                 <div class="tarjeta-capa-oscura">
-                    <h3 class="tarjeta-titulo">Point Of No Return II (2005)</h3>
-                    <p class="tarjeta-texto">Serie Puna de Atacama.</p>
+                    <h3 class="tarjeta-titulo-galeria">Point Of No Return II (2005)</h3>
+                    <p class="tarjeta-texto-galeria">Serie Puna de Atacama.</p>
                     <button class="btn-detalle bg-blue-600 text-white px-3 py-1 rounded text-sm hover:bg-blue-700" 
                             data-titulo="Point Of No Return II (2005)" 
                             data-imagen="img/retorno_2.jpg"
@@ -126,8 +124,8 @@
             <!-- 6. The Triumph Of Nature -->
             <div class="tarjeta-obra mar" style="background-image: url('img/naturaleza.jpg');">
                 <div class="tarjeta-capa-oscura">
-                    <h3 class="tarjeta-titulo">The Triumph Of Nature (2006)</h3>
-                    <p class="tarjeta-texto">Inspirada en el Glaciar Perito Moreno.</p>
+                    <h3 class="tarjeta-titulo-galeria">The Triumph Of Nature (2006)</h3>
+                    <p class="tarjeta-texto-galeria">Inspirada en el Glaciar Perito Moreno.</p>
                     <button class="btn-detalle bg-blue-600 text-white px-3 py-1 rounded text-sm hover:bg-blue-700" 
                             data-titulo="The Triumph Of Nature (2006)" 
                             data-imagen="img/naturaleza.jpg"
@@ -140,7 +138,7 @@
         </div>
     </main>
 
-    <!-- VENTANA MODAL CON VISOR 16:9 -->
+    <!-- VENTANA CON VISOR 16:9 -->
     <div id="modal-obra" class="modal-fondo">
         <div class="modal-caja">
             <div class="contenedor-imagen-16-9">
