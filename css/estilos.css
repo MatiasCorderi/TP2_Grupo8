@@ -25,7 +25,7 @@ body {
 
 /* MENÚ NAVEGACIÓN UNIFICADO */
 .menu-navegacion {
-	background-color: #000000;
+	background-color: var(--negro-gris);
 	position: sticky;
 	top: 0;
 	z-index: 1000;
@@ -71,7 +71,7 @@ body {
 
 /* BANNER Y PRESENTACIÓN */
 .cabecera-principal {
-    background-color: #000000;
+    background-color: var(--negro-gris);
     background-image: url('../img/banner.jpg');
     background-size: cover;
     background-position: center;
@@ -124,7 +124,7 @@ body {
 	border-bottom: 3px solid var(--azul-general);
 	padding-bottom: 0.5rem;
 	margin-bottom: 1.2rem;
-	color: #000000;
+	color: var(--negro-gris);
 	font-weight: bold;
     font-family: "Barlow", sans-serif;
 }
@@ -217,7 +217,7 @@ body {
 }
 
 .tarjeta-texto {
-	color: #000000;
+	color: var(--negro-gris);
 	margin-bottom: 1.2rem;
     font-family: "Barlow", sans-serif;
 }
@@ -375,7 +375,7 @@ body {
 .contenedor-imagen-16-9 {
 	width: 100%;
 	aspect-ratio: 16 / 9;
-	background-color: #000000;
+	background-color: var(--negro-gris);
 	border-radius: 6px;
 	overflow: hidden;
 	margin-bottom: 1rem;
@@ -486,7 +486,7 @@ body {
 
 /* PIE DE PÁGINA */
 .pie-pagina {
-	background-color: #000000;
+	background-color: var(--negro-gris);
 	color: var(--blanco);
 	text-align: center;
 	padding: 1.5rem;
@@ -509,7 +509,7 @@ body {
 .contenedor-video {
     width: 50%;
 	aspect-ratio: 16 / 9;
-	background-color: #000000;
+	background-color: var(--negro-gris);
 	border-radius: 6px;
 	overflow: hidden;
 	margin-bottom: 1rem;
