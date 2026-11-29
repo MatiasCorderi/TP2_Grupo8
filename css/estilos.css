@@ -536,3 +536,12 @@ body {
 	border-bottom: 3px solid var(--azul-general);
 	margin-bottom: 1rem;
 }
+
+.reel {
+    float: right;
+    clear: right;
+    width: 270px;             
+    margin: 0 0 1rem 1.5rem;
+	border: 0;
+	margin-top: 5rem;
+}
