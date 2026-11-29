@@ -573,14 +573,14 @@ body {
     max-width: 700px;
 }
 
-.bloque > .imagen-biografia,
-.bloque > .reel {
+.bloque .imagen-biografia,
+.bloque .reel {
     float: none;
     flex-shrink: 0;
     margin: 1.5rem 0 0;
 }
 
-.bloque > .reel {
+.bloque .reel {
     margin-right: 35px;
 }
 
@@ -590,7 +590,7 @@ body {
         align-items: center;
         gap: 0;
     }
-    .bloque > .reel {
+    .bloque .reel {
         margin-right: 0;
     }
 }
