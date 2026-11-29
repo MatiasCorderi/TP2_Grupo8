@@ -181,68 +181,6 @@ body {
     background-color: var(--blanco);
 }
 
-/* GRILLA Y TARJETAS ESTÁNDAR */
-.grilla-tarjetas {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-    gap: 1.5rem;
-    margin-top: 1rem;
-}
-
-.tarjeta-bloque {
-    background-color: var(--blanco);
-    border: 1px solid #e0e0e0;
-    border-radius: 8px;
-    overflow: hidden;
-    box-shadow: 0 4px 6px rgba(0,0,0,0.05);
-    display: flex;
-    flex-direction: column;
-}
-
-.tarjeta-cuerpo {
-    padding: 1.5rem;
-    flex-grow: 1;
-    display: flex;
-    flex-direction: column;
-    justify-content: space-between;
-}
-
-.tarjeta-titulo {
-	font-size: 1.25rem;
-	margin-bottom: 0.8rem;
-	color: var(--azul-oscuro);
-    font-family: "Barlow", sans-serif;
-	font-weight: 100;
-	font-style: normal;
-}
-
-.tarjeta-titulo-galeria {
-	font-size: 1.25rem;
-	margin-bottom: 0.3rem;
-	color: var(--blanco);
-    font-family: "Barlow", sans-serif;
-	font-weight: 800;
-	font-style: normal;
-	text-shadow: 3px 3px 2px var(--negro-gris);
-}
-
-.tarjeta-texto {
-	color: var(--negro-gris);
-	margin-bottom: 1.2rem;
-    font-family: "Barlow", sans-serif;
-	font-weight: 300;
-	font-style: normal;
-}
-
-.tarjeta-texto-galeria {
-	color: var(--blanco);
-	margin-bottom: 1rem;
-    font-family: "Barlow", sans-serif;
-	font-weight: 500;
-	font-style: normal;
-	text-shadow: 3px 3px 2px var(--negro-gris);
-}
-
 /* TARJETAS DE GALERÍA (CON CAPA OSCURA DE FONDO) */
 .tarjeta-obra {
 	position: relative;
@@ -305,6 +243,25 @@ body {
 	font-size: 0.9rem;
 	color: var(--azul-profundo);
 	margin-bottom: 0.8rem;
+}
+
+.tarjeta-titulo-galeria {
+	font-size: 1.25rem;
+	margin-bottom: 0.3rem;
+	color: var(--blanco);
+    font-family: "Barlow", sans-serif;
+	font-weight: 800;
+	font-style: normal;
+	text-shadow: 3px 3px 2px var(--negro-gris);
+}
+
+.tarjeta-texto-galeria {
+	color: var(--blanco);
+	margin-bottom: 1rem;
+    font-family: "Barlow", sans-serif;
+	font-weight: 500;
+	font-style: normal;
+	text-shadow: 3px 3px 2px var(--negro-gris);
 }
 
 .parrafo-texto {
