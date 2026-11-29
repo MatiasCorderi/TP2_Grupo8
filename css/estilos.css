@@ -538,8 +538,40 @@ body {
 }
 
 .reel {
-    float: right;
-    clear: right;
-    margin: 8rem 35px 1rem 1.5rem; /* arriba, derecha, abajo, izquierda */
+    width: 270px;
     border: 0;
+}
+
+.bloque {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 3rem;
+}
+
+.bloque-texto {
+    flex: 1;
+    max-width: 700px;
+}
+
+.bloque > .imagen-biografia,
+.bloque > .reel {
+    float: none;
+    flex-shrink: 0;
+    margin: 1.5rem 0 0;
+}
+
+.bloque > .reel {
+    margin-right: 35px;
+}
+
+@media (max-width: 800px) {
+    .bloque {
+        flex-direction: column;
+        align-items: center;
+        gap: 0;
+    }
+    .bloque > .reel {
+        margin-right: 0;
+    }
 }
