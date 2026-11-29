@@ -472,7 +472,7 @@ body {
 
 /* OTROS ELEMENTOS */
 
-.imagen-biografia {
+.imagen {
     float: right;
     clear: right;
     width: 340px;
@@ -523,11 +523,6 @@ body {
     justify-content: space-between;
     align-items: flex-start;
     gap: 3rem;
-}
-
-.bloque-texto {
-    flex: 1;
-    max-width: 700px;
 }
 
 .bloque .imagen-biografia,

@@ -1,86 +1,86 @@
 <!DOCTYPE html>
 <html lang="es">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Contacto - Helmut Ditsch</title>
-    <script src="https://cdn.tailwindcss.com"></script>
-    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
-    <link rel="stylesheet" href="css/estilos.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
-<body>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Contacto - Helmut Ditsch</title>
+        <script src="https://cdn.tailwindcss.com"></script>
+        <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+        <link rel="stylesheet" href="css/estilos.css">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+    <body>
 
-    <nav class="menu-navegacion">
-        <div class="menu-contenedor">
-            <a href="index.html" class="menu-logo">Helmut Ditsch</a>
-            <ul class="menu-lista">
-                <li><a href="index.html" class="menu-enlace">Inicio</a></li>
-                <li><a href="biografia.html" class="menu-enlace">Biografía</a></li>
-                <li><a href="estilo.html" class="menu-enlace">Estilo</a></li>
-                <li><a href="galeria.html" class="menu-enlace">Galería</a></li>
-                <li><a href="exposiciones.html" class="menu-enlace">Exposiciones</a></li>
-                <li><a href="musica.html" class="menu-enlace">Música</a></li>
-                <li><a href="gira.html" class="menu-enlace">Gira Nacional</a></li>
-                <li><a href="contacto.html" class="menu-enlace activo">Contacto</a></li>
-                <li><a href="creditos.html" class="menu-enlace">Créditos</a></li>
-            </ul>
-        </div>
-    </nav>
+        <nav class="menu-navegacion">
+            <div class="menu-contenedor">
+                <a href="index.html" class="menu-logo">Helmut Ditsch</a>
+                <ul class="menu-lista">
+                    <li><a href="index.html" class="menu-enlace">Inicio</a></li>
+                    <li><a href="biografia.html" class="menu-enlace">Biografía</a></li>
+                    <li><a href="estilo.html" class="menu-enlace">Estilo</a></li>
+                    <li><a href="galeria.html" class="menu-enlace">Galería</a></li>
+                    <li><a href="exposiciones.html" class="menu-enlace">Exposiciones</a></li>
+                    <li><a href="musica.html" class="menu-enlace">Música</a></li>
+                    <li><a href="gira.html" class="menu-enlace">Gira Nacional</a></li>
+                    <li><a href="contacto.html" class="menu-enlace activo">Contacto</a></li>
+                    <li><a href="creditos.html" class="menu-enlace">Créditos</a></li>
+                </ul>
+            </div>
+        </nav>
 
-    <header class="contenedor-general">
-        <h1 class="titulo-seccion">Formulario de Contacto</h1>
-    </header>
+        <header class="contenedor-general">
+            <h1 class="titulo-seccion">Formulario de Contacto</h1>
+        </header>
 
 
-    <main class="contenedor-general">
-        <p class="mb-6 text-center text-gray-600">Completa el formulario para enviar tus consultas.</p>
+        <main class="contenedor-general">
+            <p class="mb-6 text-center text-gray-600">Completa el formulario para enviar tus consultas.</p>
 
-        <form id="formulario-contacto" class="formulario-caja">
+            <form id="formulario-contacto" class="formulario-caja">
+                
+                <!-- Cajas donde JavaScript colocará los mensajes de alerta -->
+                <div id="alerta-error" class="alerta-error oculta"></div>
+                <div id="alerta-exito" class="alerta-exito oculta">¡Mensaje enviado con éxito! Nos comunicaremos a la brevedad.</div>
+
+                <div class="campo-grupo">
+                    <label for="campo-nombre" class="campo-etiqueta">Nombre Completo *</label>
+                    <input type="text" id="campo-nombre" class="campo-entrada" placeholder="Ingresa tu nombre">
+                </div>
+
+                <div class="campo-grupo">
+                    <label for="campo-correo" class="campo-etiqueta">Correo Electrónico *</label>
+                    <input type="text" id="campo-correo" class="campo-entrada" placeholder="ejemplo@correo.com">
+                </div>
+
+                <div class="campo-grupo">
+                    <label for="campo-asunto" class="campo-etiqueta">Asunto *</label>
+                    <input type="text" id="campo-asunto" class="campo-entrada" placeholder="Motivo de contacto">
+                </div>
+
+                <div class="campo-grupo">
+                    <label for="campo-mensaje" class="campo-etiqueta">Mensaje (Mínimo 10 caracteres) *</label>
+                    <textarea id="campo-mensaje" class="campo-entrada" rows="5" placeholder="Escribe tu mensaje..."></textarea>
+                </div>
+
+                <button type="submit" class="boton-destacado w-full py-3">Enviar Consulta</button>
+            </form>
             
-            <!-- Cajas donde JavaScript colocará los mensajes de alerta -->
-            <div id="alerta-error" class="alerta-error oculta"></div>
-            <div id="alerta-exito" class="alerta-exito oculta">¡Mensaje enviado con éxito! Nos comunicaremos a la brevedad.</div>
-
-            <div class="campo-grupo">
-                <label for="campo-nombre" class="campo-etiqueta">Nombre Completo *</label>
-                <input type="text" id="campo-nombre" class="campo-entrada" placeholder="Ingresa tu nombre">
+            <div id="redes-sociales">
+                <div id="redes-subtitulo">
+                    <h2 class="subtitulo-seccion">Redes Sociales</h2>
+                </div>
+                    <a href="https://www.instagram.com/helmut_ditsch/" target="_blank" class="boton-secundario">Instagram</a>
+                    <a href="https://www.facebook.com/HelmutDitschOfficialpage/" target="_blank" class="boton-secundario">Facebook</a>
+                    <a href="https://www.youtube.com/user/HELMUTDITSCHOFICIAL" target="_blank" class="boton-secundario">YouTube</a>
             </div>
 
-            <div class="campo-grupo">
-                <label for="campo-correo" class="campo-etiqueta">Correo Electrónico *</label>
-                <input type="text" id="campo-correo" class="campo-entrada" placeholder="ejemplo@correo.com">
-            </div>
+        </main>
 
-            <div class="campo-grupo">
-                <label for="campo-asunto" class="campo-etiqueta">Asunto *</label>
-                <input type="text" id="campo-asunto" class="campo-entrada" placeholder="Motivo de contacto">
-            </div>
+        <footer class="pie-pagina">
+            <p>Página sobre Helmut Ditsch | Informática General 2026</p>
+        </footer>
 
-            <div class="campo-grupo">
-                <label for="campo-mensaje" class="campo-etiqueta">Mensaje (Mínimo 10 caracteres) *</label>
-                <textarea id="campo-mensaje" class="campo-entrada" rows="5" placeholder="Escribe tu mensaje..."></textarea>
-            </div>
-
-            <button type="submit" class="boton-destacado w-full py-3">Enviar Consulta</button>
-        </form>
-        
-        <div id="redes-sociales">
-            <div id="redes-subtitulo">
-                <h2 class="subtitulo-seccion">Redes Sociales</h2>
-            </div>
-                <a href="https://www.instagram.com/helmut_ditsch/" target="_blank" class="boton-secundario">Instagram</a>
-                <a href="https://www.facebook.com/HelmutDitschOfficialpage/" target="_blank" class="boton-secundario">Facebook</a>
-                <a href="https://www.youtube.com/user/HELMUTDITSCHOFICIAL" target="_blank" class="boton-secundario">YouTube</a>
-        </div>
-
-    </main>
-
-    <footer class="pie-pagina">
-        <p>Página sobre Helmut Ditsch | Informática General 2026</p>
-    </footer>
-
-    <script src="js/script.js"></script>
-</body>
+        <script src="js/script.js"></script>
+    </body>
 </html>

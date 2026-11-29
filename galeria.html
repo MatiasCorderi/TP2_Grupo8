@@ -1,158 +1,158 @@
 <!DOCTYPE html>
 <html lang="es">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Galería de Obras - Helmut Ditsch</title>
-    <script src="https://cdn.tailwindcss.com"></script>
-    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
-    <link rel="stylesheet" href="css/estilos.css">
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
-</head>
-<body>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Galería de Obras - Helmut Ditsch</title>
+        <script src="https://cdn.tailwindcss.com"></script>
+        <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+        <link rel="stylesheet" href="css/estilos.css">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+    </head>
+    <body>
 
-    <!-- MENÚ DE NAVEGACIÓN -->
-    <nav class="menu-navegacion">
-        <div class="menu-contenedor">
-            <a href="index.html" class="menu-logo">Helmut Ditsch</a>
-            <ul class="menu-lista">
-                <li><a href="index.html" class="menu-enlace">Inicio</a></li>
-                <li><a href="biografia.html" class="menu-enlace">Biografía</a></li>
-                <li><a href="estilo.html" class="menu-enlace">Estilo</a></li>
-                <li><a href="galeria.html" class="menu-enlace activo">Galería</a></li>
-                <li><a href="exposiciones.html" class="menu-enlace">Exposiciones</a></li>
-                <li><a href="musica.html" class="menu-enlace">Música</a></li>
-                <li><a href="gira.html" class="menu-enlace">Gira Nacional</a></li>
-                <li><a href="contacto.html" class="menu-enlace">Contacto</a></li>
-                <li><a href="creditos.html" class="menu-enlace">Créditos</a></li>
-            </ul>
+        <!-- MENÚ DE NAVEGACIÓN -->
+        <nav class="menu-navegacion">
+            <div class="menu-contenedor">
+                <a href="index.html" class="menu-logo">Helmut Ditsch</a>
+                <ul class="menu-lista">
+                    <li><a href="index.html" class="menu-enlace">Inicio</a></li>
+                    <li><a href="biografia.html" class="menu-enlace">Biografía</a></li>
+                    <li><a href="estilo.html" class="menu-enlace">Estilo</a></li>
+                    <li><a href="galeria.html" class="menu-enlace activo">Galería</a></li>
+                    <li><a href="exposiciones.html" class="menu-enlace">Exposiciones</a></li>
+                    <li><a href="musica.html" class="menu-enlace">Música</a></li>
+                    <li><a href="gira.html" class="menu-enlace">Gira Nacional</a></li>
+                    <li><a href="contacto.html" class="menu-enlace">Contacto</a></li>
+                    <li><a href="creditos.html" class="menu-enlace">Créditos</a></li>
+                </ul>
+            </div>
+        </nav>
+
+        <header class="contenedor-general">
+            <h1 class="titulo-seccion">Galería de Obras Monumentales</h1>
+        </header>
+
+        <main class="contenedor-general">
+            <p class="mb-6 text-gray-700">Explora la producción del artista. Usa los botones para filtrar por temática:</p>
+
+            <!-- FILTROS DE CATEGORÍA -->
+            <div class="flex gap-2 mb-8 flex-wrap" id="contenedor-filtros">
+                <!-- El botón 'Todas' inicia activo con fondo negro y texto blanco -->
+                <button class="boton-filtro activo" data-categoria="todas">Todas</button>
+                <button class="boton-filtro" data-categoria="montana">Montañas y Glaciares</button>
+                <button class="boton-filtro" data-categoria="mar">Mares</button>
+                <button class="boton-filtro" data-categoria="monumental">Formatos Gigantes</button>
+            </div>
+
+            <!-- GRILLA DE TARJETAS CON IMÁGENES REALES -->
+            <div class="grilla-tarjetas" id="contenedor-obras">
+                
+                <!-- 1. La Cordillera (1999) -->
+                <div class="tarjeta-obra montana monumental" style="background-image: url('img/cordillera.jpg');">
+                    <div class="tarjeta-capa-oscura">
+                        <h3 class="tarjeta-titulo-galeria">La Cordillera (1999)</h3>
+                        <p class="tarjeta-texto-galeria">Banco Central de Austria (OeNB).</p>
+                        <button class="btn-detalle bg-blue-600 text-white px-3 py-1 rounded text-sm hover:bg-blue-700" 
+                                data-titulo="La Cordillera (1999)" 
+                                data-imagen="img/cordillera.jpg"
+                                data-desc="Óleo monumental adquirido por el Banco Central de Austria (OeNB) que impulsó su proyección internacional en Europa. Medida original: 150cm x 1190 cm.">
+                            Ver Detalle
+                        </button>
+                    </div>
+                </div>
+
+                <!-- 2. El Mar II (2005) -->
+                <div class="tarjeta-obra mar monumental" style="background-image: url('img/mar_2.jpg');">
+                    <div class="tarjeta-capa-oscura">
+                        <h3 class="tarjeta-titulo-galeria">El Mar II (2005)</h3>
+                        <p class="tarjeta-texto-galeria">Récord de USD 865.000 en 2010.</p>
+                        <button class="btn-detalle bg-blue-600 text-white px-3 py-1 rounded text-sm hover:bg-blue-700" 
+                                data-titulo="El Mar II (2005)" 
+                                data-imagen="img/mar_2.jpg"
+                                data-desc="Inspirada en el Océano Atlántico. Vendida en 2010 por USD 865.000 superando el récord histórico de Antonio Berni. Medida original: 150cm x 600 cm.">
+                            Ver Detalle
+                        </button>
+                    </div>
+                </div>
+
+                <!-- 3. Cosmigonon (2016) -->
+                <div class="tarjeta-obra montana monumental" style="background-image: url('img/cosmigonon.jpg');">
+                    <div class="tarjeta-capa-oscura">
+                        <h3 class="tarjeta-titulo-galeria">Cosmigonon (2016)</h3>
+                        <p class="tarjeta-texto-galeria">Récord histórico de USD 1.500.000.</p>
+                        <button class="btn-detalle bg-blue-600 text-white px-3 py-1 rounded text-sm hover:bg-blue-700" 
+                                data-titulo="Cosmigonon (2016)" 
+                                data-imagen="img/cosmigonon.jpg"
+                                data-desc="Obra cumbre vendida en Europa por USD 1.500.000, marca máxima para un artista plástico argentino vivo. Medida original: 730cm x 273cm.">
+                            Ver Detalle
+                        </button>
+                    </div>
+                </div>
+
+                <!-- 4. Perito Moreno (2017) -->
+                <div class="tarjeta-obra montana monumental" style="background-image: url('img/perito_moreno.webp');">
+                    <div class="tarjeta-capa-oscura">
+                        <h3 class="tarjeta-titulo-galeria">Perito Moreno (2017)</h3>
+                        <p class="tarjeta-texto-galeria">Lienzo gigante de 12 x 2 metros.</p>
+                        <button class="btn-detalle bg-blue-600 text-white px-3 py-1 rounded text-sm hover:bg-blue-700" 
+                                data-titulo="Glaciar Perito Moreno (2017)" 
+                                data-imagen="img/perito_moreno.webp"
+                                data-desc="Lienzo de dimensiones gigantescas que recrea la inmensidad del glaciar patagónico. Medida original: 1200cm x 200cm.">
+                            Ver Detalle
+                        </button>
+                    </div>
+                </div>
+
+                <!-- 5. Point Of No Return II -->
+                <div class="tarjeta-obra monumental" style="background-image: url('img/retorno_2.jpg');">
+                    <div class="tarjeta-capa-oscura">
+                        <h3 class="tarjeta-titulo-galeria">Point Of No Return II (2005)</h3>
+                        <p class="tarjeta-texto-galeria">Serie Puna de Atacama.</p>
+                        <button class="btn-detalle bg-blue-600 text-white px-3 py-1 rounded text-sm hover:bg-blue-700" 
+                                data-titulo="Point Of No Return II (2005)" 
+                                data-imagen="img/retorno_2.jpg"
+                                data-desc="Óleo hiperrealista inspirado en los salares de la Puna de Atacama que retrata la inmensidad de la naturaleza extrema. Medida original: 150cm x 240cm.">
+                            Ver Detalle
+                        </button>
+                    </div>
+                </div>
+
+                <!-- 6. The Triumph Of Nature -->
+                <div class="tarjeta-obra mar" style="background-image: url('img/naturaleza.jpg');">
+                    <div class="tarjeta-capa-oscura">
+                        <h3 class="tarjeta-titulo-galeria">The Triumph Of Nature (2006)</h3>
+                        <p class="tarjeta-texto-galeria">Inspirada en el Glaciar Perito Moreno.</p>
+                        <button class="btn-detalle bg-blue-600 text-white px-3 py-1 rounded text-sm hover:bg-blue-700" 
+                                data-titulo="The Triumph Of Nature (2006)" 
+                                data-imagen="img/naturaleza.jpg"
+                                data-desc="Representación del frente helado y los picos azules del glaciar patagónico, cuya reproducción permaneció exhibida durante más de una década en la Casa Rosada. Medida original: 130cm x 400cm.">
+                            Ver Detalle
+                        </button>
+                    </div>
+                </div>
+
+            </div>
+        </main>
+
+        <!-- VENTANA CON VISOR 16:9 -->
+        <div id="modal-obra" class="modal-fondo">
+            <div class="modal-caja">
+                <div class="contenedor-imagen-16-9">
+                    <img id="modal-imagen" src="" alt="Obra de Helmut Ditsch">
+                </div>
+                <h3 id="modal-titulo" class="text-xl font-bold mb-2"></h3>
+                <p id="modal-descripcion" class="text-gray-700 mb-4"></p>
+                <button id="btn-cerrar-modal" class="bg-gray-800 text-white px-4 py-2 rounded">Cerrar Ventana</button>
+            </div>
         </div>
-    </nav>
 
-    <header class="contenedor-general">
-        <h1 class="titulo-seccion">Galería de Obras Monumentales</h1>
-    </header>
+        <footer class="pie-pagina">
+            <p>Página sobre Helmut Ditsch | Informática General 2026</p>
+        </footer>
 
-    <main class="contenedor-general">
-        <p class="mb-6 text-gray-700">Explora la producción del artista. Usa los botones para filtrar por temática:</p>
-
-        <!-- FILTROS DE CATEGORÍA -->
-        <div class="flex gap-2 mb-8 flex-wrap" id="contenedor-filtros">
-            <!-- El botón 'Todas' inicia activo con fondo negro y texto blanco -->
-            <button class="boton-filtro activo" data-categoria="todas">Todas</button>
-            <button class="boton-filtro" data-categoria="montana">Montañas y Glaciares</button>
-            <button class="boton-filtro" data-categoria="mar">Mares</button>
-            <button class="boton-filtro" data-categoria="monumental">Formatos Gigantes</button>
-        </div>
-
-        <!-- GRILLA DE TARJETAS CON IMÁGENES REALES -->
-        <div class="grilla-tarjetas" id="contenedor-obras">
-            
-            <!-- 1. La Cordillera (1999) -->
-            <div class="tarjeta-obra montana monumental" style="background-image: url('img/cordillera.jpg');">
-                <div class="tarjeta-capa-oscura">
-                    <h3 class="tarjeta-titulo-galeria">La Cordillera (1999)</h3>
-                    <p class="tarjeta-texto-galeria">Banco Central de Austria (OeNB).</p>
-                    <button class="btn-detalle bg-blue-600 text-white px-3 py-1 rounded text-sm hover:bg-blue-700" 
-                            data-titulo="La Cordillera (1999)" 
-                            data-imagen="img/cordillera.jpg"
-                            data-desc="Óleo monumental adquirido por el Banco Central de Austria (OeNB) que impulsó su proyección internacional en Europa. Medida original: 150cm x 1190 cm.">
-                        Ver Detalle
-                    </button>
-                </div>
-            </div>
-
-            <!-- 2. El Mar II (2005) -->
-            <div class="tarjeta-obra mar monumental" style="background-image: url('img/mar_2.jpg');">
-                <div class="tarjeta-capa-oscura">
-                    <h3 class="tarjeta-titulo-galeria">El Mar II (2005)</h3>
-                    <p class="tarjeta-texto-galeria">Récord de USD 865.000 en 2010.</p>
-                    <button class="btn-detalle bg-blue-600 text-white px-3 py-1 rounded text-sm hover:bg-blue-700" 
-                            data-titulo="El Mar II (2005)" 
-                            data-imagen="img/mar_2.jpg"
-                            data-desc="Inspirada en el Océano Atlántico. Vendida en 2010 por USD 865.000 superando el récord histórico de Antonio Berni. Medida original: 150cm x 600 cm.">
-                        Ver Detalle
-                    </button>
-                </div>
-            </div>
-
-            <!-- 3. Cosmigonon (2016) -->
-            <div class="tarjeta-obra montana monumental" style="background-image: url('img/cosmigonon.jpg');">
-                <div class="tarjeta-capa-oscura">
-                    <h3 class="tarjeta-titulo-galeria">Cosmigonon (2016)</h3>
-                    <p class="tarjeta-texto-galeria">Récord histórico de USD 1.500.000.</p>
-                    <button class="btn-detalle bg-blue-600 text-white px-3 py-1 rounded text-sm hover:bg-blue-700" 
-                            data-titulo="Cosmigonon (2016)" 
-                            data-imagen="img/cosmigonon.jpg"
-                            data-desc="Obra cumbre vendida en Europa por USD 1.500.000, marca máxima para un artista plástico argentino vivo. Medida original: 730cm x 273cm.">
-                        Ver Detalle
-                    </button>
-                </div>
-            </div>
-
-            <!-- 4. Perito Moreno (2017) -->
-            <div class="tarjeta-obra montana monumental" style="background-image: url('img/perito_moreno.webp');">
-                <div class="tarjeta-capa-oscura">
-                    <h3 class="tarjeta-titulo-galeria">Perito Moreno (2017)</h3>
-                    <p class="tarjeta-texto-galeria">Lienzo gigante de 12 x 2 metros.</p>
-                    <button class="btn-detalle bg-blue-600 text-white px-3 py-1 rounded text-sm hover:bg-blue-700" 
-                            data-titulo="Glaciar Perito Moreno (2017)" 
-                            data-imagen="img/perito_moreno.webp"
-                            data-desc="Lienzo de dimensiones gigantescas que recrea la inmensidad del glaciar patagónico. Medida original: 1200cm x 200cm.">
-                        Ver Detalle
-                    </button>
-                </div>
-            </div>
-
-            <!-- 5. Point Of No Return II -->
-            <div class="tarjeta-obra monumental" style="background-image: url('img/retorno_2.jpg');">
-                <div class="tarjeta-capa-oscura">
-                    <h3 class="tarjeta-titulo-galeria">Point Of No Return II (2005)</h3>
-                    <p class="tarjeta-texto-galeria">Serie Puna de Atacama.</p>
-                    <button class="btn-detalle bg-blue-600 text-white px-3 py-1 rounded text-sm hover:bg-blue-700" 
-                            data-titulo="Point Of No Return II (2005)" 
-                            data-imagen="img/retorno_2.jpg"
-                            data-desc="Óleo hiperrealista inspirado en los salares de la Puna de Atacama que retrata la inmensidad de la naturaleza extrema. Medida original: 150cm x 240cm.">
-                        Ver Detalle
-                    </button>
-                </div>
-            </div>
-
-            <!-- 6. The Triumph Of Nature -->
-            <div class="tarjeta-obra mar" style="background-image: url('img/naturaleza.jpg');">
-                <div class="tarjeta-capa-oscura">
-                    <h3 class="tarjeta-titulo-galeria">The Triumph Of Nature (2006)</h3>
-                    <p class="tarjeta-texto-galeria">Inspirada en el Glaciar Perito Moreno.</p>
-                    <button class="btn-detalle bg-blue-600 text-white px-3 py-1 rounded text-sm hover:bg-blue-700" 
-                            data-titulo="The Triumph Of Nature (2006)" 
-                            data-imagen="img/naturaleza.jpg"
-                            data-desc="Representación del frente helado y los picos azules del glaciar patagónico, cuya reproducción permaneció exhibida durante más de una década en la Casa Rosada. Medida original: 130cm x 400cm.">
-                        Ver Detalle
-                    </button>
-                </div>
-            </div>
-
-        </div>
-    </main>
-
-    <!-- VENTANA CON VISOR 16:9 -->
-    <div id="modal-obra" class="modal-fondo">
-        <div class="modal-caja">
-            <div class="contenedor-imagen-16-9">
-                <img id="modal-imagen" src="" alt="Obra de Helmut Ditsch">
-            </div>
-            <h3 id="modal-titulo" class="text-xl font-bold mb-2"></h3>
-            <p id="modal-descripcion" class="text-gray-700 mb-4"></p>
-            <button id="btn-cerrar-modal" class="bg-gray-800 text-white px-4 py-2 rounded">Cerrar Ventana</button>
-        </div>
-    </div>
-
-    <footer class="pie-pagina">
-        <p>Página sobre Helmut Ditsch | Informática General 2026</p>
-    </footer>
-
-    <script src="js/script.js"></script>
-</body>
+        <script src="js/script.js"></script>
+    </body>
 </html>
