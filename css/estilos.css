@@ -540,8 +540,6 @@ body {
 .reel {
     float: right;
     clear: right;
-    width: 270px;             
-    margin: 0 0 1rem 1.5rem;
-	border: 0;
-	margin-top: 5rem;
+    margin: 8rem 35px 1rem 1.5rem; /* arriba, derecha, abajo, izquierda */
+    border: 0;
 }
