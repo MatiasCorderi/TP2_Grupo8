@@ -26,7 +26,7 @@ Nombre : Helmut Ditsch (artísta plástico contemporáneo, montañista, composit
 - CSS3
 - JavaScript
 - FrameworkCSS : Tailwind CSS
-- Libería JavaScript : jsDelivr
+- Libería JavaScript : jsDelivr SweetAlert2
 - Otras herramientas : Git y Github / Github Pages /Github Desktop
 
 ## Funcionalidades principales
