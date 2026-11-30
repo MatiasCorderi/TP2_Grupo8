@@ -1,8 +1,8 @@
 // Esperar a que el DOM esté completamente cargado (Clase 07)
 document.addEventListener('DOMContentLoaded', function () {
-  // =========================================================
-  // 1. ESTRUCTURA DE DATOS PARA LAS OBRAS (Clases 09 y 10)
-  // =========================================================
+
+  // 1. ESTRUCTURA DE DATOS PARA LAS OBRAS
+
   const obras = [
     {
       titulo: 'La Cordillera (1999)',
@@ -54,35 +54,33 @@ document.addEventListener('DOMContentLoaded', function () {
     }
   ];
 
-  // =========================================================
-  // 2. VENTANA MODAL CON SWEETALERT2 PARA LA GALERÍA
-  // =========================================================
+  // 2. VENTANA CON SWEETALERT2 PARA LA GALERÍA
+
   const botonesDetalle = document.querySelectorAll('.btn-detalle, .boton-principal');
 
-if (botonesDetalle.length > 0) {
-  botonesDetalle.forEach(function (boton, indice) {
-    boton.addEventListener('click', function (e) {
-      e.preventDefault();
+  if (botonesDetalle.length > 0) {
+    botonesDetalle.forEach(function (boton, indice) {
+      boton.addEventListener('click', function (e) {
+        e.preventDefault();
 
-      const obra = obras[indice];
-      if (obra) {
-        Swal.fire({
-          title: obra.titulo,
-          text: obra.descripcion,
-          imageUrl: obra.imagen,
-          imageAlt: obra.titulo,
-          imageWidth: 600, // Quitamos imageHeight para evitar que se aplane
-          confirmButtonText: 'Cerrar Ficha',
-          confirmButtonColor: '#0477BF'
-        });
-      }
+        const obra = obras[indice];
+        if (obra) {
+          Swal.fire({
+            title: obra.titulo,
+            text: obra.descripcion,
+            imageUrl: obra.imagen,
+            imageAlt: obra.titulo,
+            imageWidth: 600, // Quitamos imageHeight para evitar que se aplane
+            confirmButtonText: 'Cerrar Ficha',
+            confirmButtonColor: '#0477BF'
+          });
+        }
+      });
     });
-  });
-}
+  }
 
-  // =========================================================
-  // 3. FILTRADO DE CATEGORÍAS EN LA GALERÍA (Clases 08, 09, 11 y 14)
-  // =========================================================
+  // 3. FILTRADO DE CATEGORÍAS EN LA GALERÍA
+
   const botonesFiltro = document.querySelectorAll('.boton-filtro');
   const tarjetasObra = document.querySelectorAll('.tarjeta-obra, .obra-tarjeta');
 
@@ -114,14 +112,13 @@ if (botonesDetalle.length > 0) {
     });
   }
 
-  // =========================================================
-  // 4. VALIDACIÓN DE FORMULARIO CON SWEETALERT2 (Clase 22)
-  // =========================================================
+  // 4. VALIDACIÓN DE FORMULARIO CON SWEETALERT2
+
   const formulario = document.querySelector('#formulario-contacto');
 
   if (formulario) {
     formulario.addEventListener('submit', function (evento) {
-      // Evitar envío por defecto (Clases 07 y 22)
+      // Evitar envío por defecto
       evento.preventDefault();
 
       const inputNombre = document.querySelector('#campo-nombre');
