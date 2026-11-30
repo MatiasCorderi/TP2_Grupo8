@@ -48,8 +48,8 @@ document.addEventListener('DOMContentLoaded', function () {
       titulo: 'The Triumph Of Nature (2006)',
       descripcion: 'Exposición emblemática que reúne grandes lienzos sobre agua, hielo y desiertos expuestos en Viena.',
       imagen: 'img/naturaleza.jpg',
-      esMontana: false,
-      esMar: true,
+      esMontana: true,
+      esMar: false,
       esMonumental: false
     }
   ];
